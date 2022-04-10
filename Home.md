@@ -1,4 +1,4 @@
-# Quick overview:
+# Quick overview
 
 **Holy Spreadsheet** is a Windows desktop application that helps you to format your text data that you can copy from CSV, XLSX or anywhere you need.
 
@@ -8,7 +8,7 @@ There always two steps you do using this app:
 1. Split source text into separate cells and rows specifying delimiter.
 2. Specify output delimiter, cell wrapping symbols, row wrapping symbols and generate new text content using selected options.
 
-# How it works:
+# How it works
 
 1. This is the main and the only screen of the app.
 ![image](https://user-images.githubusercontent.com/32239261/162621021-5f3d02ef-eddc-44ff-ae5a-97b06736b0d6.png)
