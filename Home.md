@@ -13,7 +13,7 @@ There always two steps you do using this app:
 # Get app
 Go to [latest release](https://github.com/ValeryDevyatkin/HolySpreadsheet/releases/latest). Download **HolySpreadsheetSetup.exe** from the Assets and run it _(note that app is not signed for the moment, so you will see the warning)_. Install **.NET 5** on your machine to run the app. App uses [Squirrel + GitHub](https://github.com/Squirrel/Squirrel.Windows/blob/develop/docs/using/github.md) method to maintain deploy, distribution and updates, so you will get a new version of the app automatically if it was installed on your machine.
 
-# How it works
+# How it Works
 
 ### 1. Main screen
 This is the main and the only screen of the app.
