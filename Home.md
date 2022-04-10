@@ -17,7 +17,7 @@ This is the main and the only screen of the app.
 > ![image](https://user-images.githubusercontent.com/32239261/162621021-5f3d02ef-eddc-44ff-ae5a-97b06736b0d6.png)
 
 ### 2. Copy from clipboard
-Click in the text area of the **Input** region to fill it with content from clipboard.
+Click in the text area of the **Input** region to fill it with content from the clipboard.
 > ![image](https://user-images.githubusercontent.com/32239261/162625672-e5355987-76bd-43ab-a103-97f9fcb24961.png)
 
 ### 3. Specify delimiter
@@ -53,7 +53,7 @@ Right click in the result text area to see context menu. Chose **Remove duplicat
 > ![image](https://user-images.githubusercontent.com/32239261/162627264-12ed5b30-988c-4d88-847f-ed285a4a9024.png)
 
 ### 11. Copy to clipboard
-Click in the result text area to copy text to clipboard. Then use in your Insert SQL statement.
+Click in the result text area to copy text to clipboard. Then use it in your Insert SQL statement.
 > ![image](https://user-images.githubusercontent.com/32239261/162626732-24134f01-031b-4ab1-acaf-e7fb437a4fc6.png)
 
 ### 12. Quick actions
@@ -61,5 +61,5 @@ You can use quick formatting presets from context menu in the **Output** region.
 > ![image](https://user-images.githubusercontent.com/32239261/162626934-5b045204-e133-4ba9-9524-c2e8f506b866.png)
 
 ### 13. Extra quick actions
-You can do the same with **Quick** buttons on the left side of app window. All these button will **COPY TEXT FROM CLIPBOARD** first. Then the will perform both **Grid** and **Output** processing. Note that all the actions will use selected **Delimiter** option to split input text. And **Quick** **Process** button will also use all the **Output** settings.
+You can do the same with **Quick** buttons on the left side of app window. All these button will **COPY TEXT FROM CLIPBOARD** first. Then they will perform both **Grid** and **Output** processing. Note that all the actions will use selected **Delimiter** option to split input text. And **Quick** **Process** button will also use all the **Output** settings.
 > ![image](https://user-images.githubusercontent.com/32239261/162627030-80cf3a7f-1b48-4987-be88-4f6849b41b28.png)
