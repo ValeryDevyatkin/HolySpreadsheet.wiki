@@ -38,7 +38,7 @@ There always two steps you do using this app:
 ![image](https://user-images.githubusercontent.com/32239261/162626599-ecc139e0-ee35-454e-ae19-2ea2e550a01a.png)
 
 10. Right click in the result text area to see context menu. Chose 'Remove duplicates' to get rid of duplicates.
-![image](https://user-images.githubusercontent.com/32239261/162626670-25e43194-f481-4bed-8cce-c5295c25e28b.png)
+![image](https://user-images.githubusercontent.com/32239261/162627264-12ed5b30-988c-4d88-847f-ed285a4a9024.png)
 
 11. Click in the result text area to copy text to clipboard. Then use in your Insert SQL statement.
 ![image](https://user-images.githubusercontent.com/32239261/162626732-24134f01-031b-4ab1-acaf-e7fb437a4fc6.png)
