@@ -45,7 +45,7 @@ Chose **Disable cell wrapping** option from context menu to disable cell formatt
 
 ### 8. Set output options and process
 Specify **Output** options and click **Process**. **Row wrapper** is what from the left and right from each row. **Cell wrapper** is what from the left and right from each cell.
-> ![image](https://user-images.githubusercontent.com/32239261/162626462-7c495c1d-e9f4-4620-ab37-c5e81c40de7d.png)
+> ![image](https://user-images.githubusercontent.com/32239261/162639576-9943cb71-c3f6-4ecc-8618-e5c48fe51972.png)
 
 ### 9. See result
 As result we can see following text. As we can see first column was wrapped with quotes, and second wasn't because we have deactivated wrapping for this column. Also one column is not in the result, because it was deactivated.
@@ -53,7 +53,7 @@ As result we can see following text. As we can see first column was wrapped with
 
 ### 10. Remove duplicates
 Right click in the result text area to see context menu. Chose **Remove duplicates** to get rid of duplicates.
-> ![image](https://user-images.githubusercontent.com/32239261/162627264-12ed5b30-988c-4d88-847f-ed285a4a9024.png)
+> ![image](https://user-images.githubusercontent.com/32239261/162639553-8cbfe32a-bbc4-423a-9a4e-c96adc0853ff.png)
 
 ### 11. Copy to clipboard
 Click in the result text area to copy text to clipboard. Then use it in your Insert SQL statement.
