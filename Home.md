@@ -10,6 +10,9 @@ There always two steps you do using this app:
 1. Split source text into separate cells and rows specifying delimiter.
 2. Specify output delimiter, cell wrapping symbols, row wrapping symbols and generate new text content using selected options.
 
+# Get app
+Go to [latest release](HolySpreadsheetSetup.exe). Download **HolySpreadsheetSetup.exe** from the Assets. Install **.NET 5** on your machine to run the app. App uses [Squirrel + GitHub](https://github.com/Squirrel/Squirrel.Windows/blob/develop/docs/using/github.md) method to maintain deploy, distribution and updates, so you will get new version of the app automatically once it installed on your machine.
+
 # How it works
 
 ### 1. Main screen
