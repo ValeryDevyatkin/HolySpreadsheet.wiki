@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/32239261/162627371-2522e5e1-3df8-4c6c-9a65-48ef333a0257.png)
 
-**Holy Spreadsheet** is a Windows desktop application that helps you to format your text data that you can copy from CSV, XLSX or anywhere you need.
+**Holy Spreadsheet** is a Windows desktop WPF application that helps you to format your text data that you can copy from CSV, XLSX or anywhere you need.
 
 The main idea of app is to provide an one-click possibility to transform spreadsheet content into set of rows that you can use in your SQL query. Another example of use is transforming text copied from SQL selection result into CSV table where each cell is wrapped, for example, into double quotes. Or you just can reformat your CSV content.
 
@@ -11,7 +11,7 @@ There always two steps you do using this app:
 2. Specify output delimiter, cell wrapping symbols, row wrapping symbols and generate new text content using selected options.
 
 # Get app
-Go to [latest release](HolySpreadsheetSetup.exe). Download **HolySpreadsheetSetup.exe** from the Assets. Install **.NET 5** on your machine to run the app. App uses [Squirrel + GitHub](https://github.com/Squirrel/Squirrel.Windows/blob/develop/docs/using/github.md) method to maintain deploy, distribution and updates, so you will get new version of the app automatically once it installed on your machine.
+Go to [latest release](https://github.com/ValeryDeviatkin/HolySpreadsheet/releases). Download **HolySpreadsheetSetup.exe** from the Assets. Install **.NET 5** on your machine to run the app. App uses [Squirrel + GitHub](https://github.com/Squirrel/Squirrel.Windows/blob/develop/docs/using/github.md) method to maintain deploy, distribution and updates, so you will get new version of the app automatically once it installed on your machine.
 
 # How it works
 
