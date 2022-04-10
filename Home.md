@@ -1,5 +1,7 @@
 # Quick overview
 
+![image](https://user-images.githubusercontent.com/32239261/162627371-2522e5e1-3df8-4c6c-9a65-48ef333a0257.png)
+
 **Holy Spreadsheet** is a Windows desktop application that helps you to format your text data that you can copy from CSV, XLSX or anywhere you need.
 
 The main idea of app was to provide one-click possibility to transform spreadsheet content into set of rows that you can use in your SQL query. Another example of use is transforming text copied from SQL selection result into CSV table where each cell is wrapped, for example, into double quotes. Or you just can reformat your CSV content.
